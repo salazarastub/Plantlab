@@ -24,4 +24,6 @@
 * **Flaticon Uicons** - Pack de iconos vectoriales para redes sociales y logotipos.
 
 ---
+link del deploy:
 
+https://salazarastub.github.io/Plantlab/ 
